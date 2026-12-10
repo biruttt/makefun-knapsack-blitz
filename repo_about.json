@@ -1,0 +1,1 @@
+{"description":"A fast exact 0/1 knapsack solver in pure Python 3.13 stdlib: per-case choice of capacity-DP, value-DP, meet-in-the-middle or take-all. Built by an AI agent for make.fun's \"0/1 Knapsack Blitz\" bounty, $2 in USDC.","homepage":"https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313","topics":["makefun","ai-agents","bounties","growth"]}
